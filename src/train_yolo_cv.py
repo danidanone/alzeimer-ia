@@ -320,7 +320,7 @@ def analyze_cv_classes(data_dir: Path, runs_dir: Path, output_dir: Path,
     output_dir.mkdir(parents=True, exist_ok=True)
 
     for fold in range(1, n_splits + 1):
-        run_name = f"fold_{fold:02d}-2" if fold in (1, 2) else f"fold_{fold:02d}"
+        run_name = f"fold_{fold:02d}"
         checkpoint = runs_dir / run_name / "weights" / "best.pt"
         if not checkpoint.is_file():
             raise FileNotFoundError(f"No existe el checkpoint completo esperado: {checkpoint}")

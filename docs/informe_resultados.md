@@ -42,14 +42,14 @@ Durante el entrenamiento final, Ultralytics mantuvo una carpeta `val` para regis
 
 | Fold | Exactitud top-1 |
 | ---: | ---: |
-| 1 (repetido) | 89,62 % |
+| 1 | 89,62 % |
 | 2 | 90,74 % |
 | 3 | 90,85 % |
 | 4 | 89,84 % |
 | 5 | 90,74 % |
 | **Media ± desviación estándar muestral** | **90,36 % ± 0,58 puntos** |
 
-La exactitud de cada fold se obtuvo del campo `accuracy` de su informe de clasificación. Para el fold 1 se usó la ejecución repetida `fold_01-2`; para el fold 2, `fold_02-2`.
+La exactitud de cada fold se obtuvo del campo `accuracy` de su informe de clasificación. Para los folds 1 y 2 se conservaron los resultados de las ejecuciones repetidas al normalizar los nombres de sus carpetas a `fold_01` y `fold_02`.
 
 | Clase | Precisión media CV | Recall medio CV | F1 medio CV |
 | --- | ---: | ---: | ---: |
