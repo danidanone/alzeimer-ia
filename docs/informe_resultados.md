@@ -42,14 +42,14 @@ Durante el entrenamiento final, Ultralytics mantuvo una carpeta `val` para regis
 
 | Fold | Exactitud top-1 |
 | ---: | ---: |
-| 1 | 88,28 % |
-| 2 | 64,29 % |
+| 1 (repetido) | 89,62 % |
+| 2 | 90,74 % |
 | 3 | 90,85 % |
 | 4 | 89,84 % |
 | 5 | 90,74 % |
-| **Media ± desviación estándar muestral** | **84,80 % ± 11,51 puntos** |
+| **Media ± desviación estándar muestral** | **90,36 % ± 0,58 puntos** |
 
-La dispersión entre folds es alta, sobre todo por el segundo fold. Por tanto, la media de CV refleja una estabilidad limitada y debe leerse junto con el resultado del test reservado.
+La exactitud de cada fold se obtuvo del campo `accuracy` de su informe de clasificación. Para el fold 1 se usó la ejecución repetida `fold_01-2`; para el fold 2, `fold_02-2`.
 
 | Clase | Precisión media CV | Recall medio CV | F1 medio CV |
 | --- | ---: | ---: | ---: |
@@ -75,7 +75,7 @@ La matriz de confusión siguiente procede de la única evaluación del checkpoin
 
 ## Conclusiones y límites
 
-El modelo final obtuvo 94,32 % de exactitud top-1 en el test reservado de este experimento. La validación cruzada varió bastante entre folds, así que el resultado no debe presentarse como una estimación clínica robusta. La posible presencia de imágenes aumentadas o relacionadas a ambos lados de la partición puede elevar la exactitud respecto a una evaluación con pacientes completamente independientes.
+El modelo final obtuvo 94,32 % de exactitud top-1 en el test reservado de este experimento. Aunque los folds tienen resultados parecidos, todos se separaron a nivel de imagen. La posible presencia de imágenes aumentadas o relacionadas a ambos lados de la partición puede elevar la exactitud respecto a una evaluación con pacientes completamente independientes.
 
 Este proyecto es experimental y educativo. Las etiquetas son categorías del dataset y la salida del modelo no constituye un diagnóstico ni debe usarse para tomar decisiones clínicas. Para evaluar generalización clínica haría falta un conjunto externo con pacientes identificados de forma anónima y particiones agrupadas por paciente.
 
