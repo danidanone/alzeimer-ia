@@ -28,6 +28,10 @@ mlruns/
 *.onnx
 *.ckpt
 
+# Artefacto final documentado para compartir en el repositorio
+!artifacts/
+!artifacts/yolo26n-cls-final.pt
+
 # Secretos y configuración local
 .env
 .env.*
