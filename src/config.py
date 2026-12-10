@@ -8,6 +8,8 @@ DATA_INTERIM = ROOT / "data" / "interim"
 DATA_PROCESSED = ROOT / "data" / "processed"
 MODELS_DIR = ROOT / "models"
 REPORTS_DIR = ROOT / "reports"
+YOLO_DATA_DIR = DATA_PROCESSED / "yolo_cls"
+YOLO_REPORTS_DIR = REPORTS_DIR / "yolo_cv"
 
 # --- Dataset de imágenes MRI ---
 KAGGLE_IMAGES_DATASET = "aryansinghal10/alzheimers-multiclass-dataset-equal-and-augmented"
@@ -43,3 +45,10 @@ EXPECTED_PER_CLASS = {"MildDemented": 896, "ModerateDemented": 64, "NonDemented"
 
 # --- General ---
 RANDOM_STATE = 42
+
+# --- Entrenamiento YOLO de clasificación (src/train_yolo_cv.py) ---
+# El 30 % se reserva como test final; los 5 folds se generan exclusivamente
+# dentro del 70 % de desarrollo.
+TEST_SIZE = 0.30
+N_SPLITS = 5
+YOLO_MODEL = "yolo26n-cls.pt"
