@@ -1,0 +1,34 @@
+# Entornos y cachés de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Configuración local del IDE y sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Datos descargados o generados: se regeneran con el pipeline
+data/raw/
+data/interim/
+data/processed/
+reports/
+
+# Artefactos de entrenamiento y experimentos
+models/
+runs/
+wandb/
+mlruns/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
